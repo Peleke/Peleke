@@ -4,8 +4,6 @@ Principal engineer & architect — cloud, AI, and the systems that ship them.
 
 [peleke.me](https://peleke.me) · [Writing](https://peleke.me/writing) · [LinkedIn](https://linkedin.com/in/peleke) · [peleke.s@pm.me](mailto:peleke.s@pm.me)
 
-All the work below was built with Claude's assistance.
-
 ### Templates, Quickstarts, & Tools
 
 **Evals**
@@ -31,3 +29,10 @@ I took OpenClaw apart, threat-modeled it, and found what I'd thought: A wide-ope
 ### Fiat Vox (book, in progress)
 
 - [Fiat Vox](https://peleke.github.io/fiat-vox/): sound, phonetics, and DSP, working toward animal linguistics. Source: [Peleke/fiat-vox](https://github.com/Peleke/fiat-vox).
+
+---
+
+### How I use AI
+
+- **Delegated to Claude:** industry-facing work in general. That covers architecture, software engineering, platform work and other solved problems I know well, plus work I need operationally but don't specialise in, such as visual assets. I set the direction and review the output.
+- **Mine, disclosed pointwise:** academic work and research, including Fiat Vox; algorithms; and above all evaluations, post-training and experiment work. I write these myself, except where a page, repo or commit says otherwise.
