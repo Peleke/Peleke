@@ -1,8 +1,17 @@
 # Peleke Sengstacke
 
-Principal engineer & architect — cloud, AI, and the systems that ship them.
+I build AI agents that work against real data, and I spend a lot of my time on how to keep them from doing something dumb with it. Before that I wrote two-thirds of a 24-week cybersecurity bootcamp and built the labs where students attacked and defended real systems, which ran at 40+ universities.
+
+**Work with me:** I'm taking on audits of how teams use AI agents and LLMs, and training for the engineers who build with them. I'm also open to contract roles.
 
 [peleke.me](https://peleke.me) · [Writing](https://peleke.me/writing) · [LinkedIn](https://linkedin.com/in/peleke) · [peleke.s@pm.me](mailto:peleke.s@pm.me)
+
+### Watch and read
+
+- **How to Build an Analyst:** a YouTube series that builds a data analyst agent over MCP. [Part 1](https://www.youtube.com/watch?v=IvWYZneq4j8) · [Part 2](https://www.youtube.com/watch?v=iSh0h7-joTY) · code in [analyst-starter](https://github.com/Peleke/analyst-starter)
+- **Localhost won't protect your MCP server:** [short](https://www.youtube.com/shorts/isG4e2iwGIA)
+- **OpenClaw, more like BrokenClaw:** [opinion](https://peleke.me/writing/openclaw-more-like-brokenclaw)
+- **Hand-written tutorials:** functional JavaScript on DigitalOcean, [fusion and transduction](https://www.digitalocean.com/community/tutorials/javascript-functional-programming-explained-fusion-transduction) and [partial application and currying](https://www.digitalocean.com/community/tutorials/javascript-functional-programming-explained-partial-application-and-currying)
 
 ### Templates, Quickstarts, & Tools
 
