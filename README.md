@@ -33,7 +33,7 @@ Agents install skills the way developers install packages, and a skill is text t
 
 ### Fiat Vox (book, in progress)
 
-Fiat Vox is a book I'm writing in the open on how machines hear animal sounds, starting from phonetics and signal processing and working up to the deep learning models bioacousticians use. The current chapters train CNNs and a ResNet34 on Mel spectrograms of the Hillenbrand vowel recordings, the same kind of input BirdNET uses, and later ones point that work at whale and corvid calls.
+Fiat Vox is a book I'm writing in the open on how machines hear animal sounds, starting from phonetics and signal processing and working up to the deep learning models bioacousticians use. The chapters coming next train CNNs on Mel spectrograms of the Hillenbrand vowel recordings, the same kind of input BirdNET uses, and later ones point that work at whale and corvid calls.
 
 - [Fiat Vox](https://peleke.github.io/fiat-vox/): read it online. Source: [Peleke/fiat-vox](https://github.com/Peleke/fiat-vox).
 
