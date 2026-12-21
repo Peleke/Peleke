@@ -10,34 +10,32 @@ I build AI agents that work against real data, and I spend a lot of my time on h
 
 - **How to Build an Analyst:** a YouTube series that builds a data analyst agent over MCP. [Part 1](https://www.youtube.com/watch?v=IvWYZneq4j8) · [Part 2](https://www.youtube.com/watch?v=iSh0h7-joTY) · code in [analyst-starter](https://github.com/Peleke/analyst-starter)
 - **Localhost won't protect your MCP server:** [short](https://www.youtube.com/shorts/isG4e2iwGIA)
-- **OpenClaw, more like BrokenClaw:** [opinion](https://peleke.me/writing/openclaw-more-like-brokenclaw)
 - **Hand-written tutorials:** functional JavaScript on DigitalOcean, [fusion and transduction](https://www.digitalocean.com/community/tutorials/javascript-functional-programming-explained-fusion-transduction) and [partial application and currying](https://www.digitalocean.com/community/tutorials/javascript-functional-programming-explained-partial-application-and-currying)
 
 ### Templates, Quickstarts, & Tools
 
 **Evals**
 
+<img src="https://raw.githubusercontent.com/Peleke/gold-tinted-glasses/main/docs/figures/f2-blind-reveal.svg" alt="gold-tinted-glasses in blind mode: the reviewer picks the labels first, and only then sees the model's draft" width="600" />
+
+- [gold-tinted-glasses](https://github.com/Peleke/gold-tinted-glasses) (`gtg`): a small local tool for checking an eval's answer key before anything gets scored against it. You decide each example under a written rubric and only then see the model's draft, and every decision is saved with who made it and which version of the rubric they used. Bun and TypeScript.
 - [sia-starter](https://github.com/Peleke/sia-starter): templates for checking whether an agent actually learns (learning-check, signal-card, gold-set). Cold-run agents tested them on six public agent repos before release. MIT.
 
-**Observability**
-
-- [datadog-agent-cites-sources](https://github.com/Peleke/datadog-agent-cites-sources): quickstart for Claude Code with Datadog. The agent's sessions show up as traces in Datadog APM, and every decision in its pull requests links the doc section that justifies it. Runs on Vercel and Supabase.
-
-### Agent security: Inside the Machine
-
-I took OpenClaw apart, threat-modeled it, and found what I'd thought: A wide-open, utterly unprotected identity layer. Plain-text Markdown the agent loads verbatim into its system prompt is a considerable exposure, but remains a standard "feature" in many agentic harness configurations. [Inside the Machine](https://peleke.me/writing/inside-the-machine) is the four-article record. The same class of problem drew wider attention in October 2026, from [Forever Security](https://forever.security/blog/hijacking-ai-agents-via-downloads-folder/) and the [Cloud Security Alliance](https://labs.cloudsecurityalliance.org/research/csa-research-note-agent-instruction-file-poisoning-20261027/). You'll probably keep seeing it. 
-
-- [Vindler](https://github.com/Peleke/openclaw): OpenClaw fork for experimenting with agent monitoring and learning
-- [Bilrost](https://github.com/Peleke/openclaw-sandbox): Lima VM that isolates the agent (because properly hardening it is difficult).
+The two fit together. sia-starter's gold-set template plans which examples you'll measure on, and gtg is where a person checks their answers.
 
 ### Skills, marketplaces, security
 
+Agents install skills the way developers install packages, and a skill is text the agent follows, so a bad one can make it do anything it has access to. Brunnr scans skills before they go in, and its worked bypass shows what a scan still misses. That gap is why Bilrost runs the agent inside its own VM.
+
 - [Skillipedia](https://github.com/Peleke/skillipedia): browsable index of agent skills ([live](https://skillipedia.vercel.app))
 - [Brunnr](https://github.com/Peleke/brunnr): security scanner and skills marketplace for Claude Code, with a [worked bypass](https://github.com/Peleke/brunnr/tree/main/exploits/glassworm-bypass) showing where scanners fall short.
+- [Bilrost](https://github.com/Peleke/openclaw-sandbox): Lima VM that isolates the agent, for when hardening the agent itself isn't enough.
 
 ### Fiat Vox (book, in progress)
 
-- [Fiat Vox](https://peleke.github.io/fiat-vox/): sound, phonetics, and DSP, working toward animal linguistics. Source: [Peleke/fiat-vox](https://github.com/Peleke/fiat-vox).
+Fiat Vox is a book I'm writing in the open on how machines hear animal sounds, starting from phonetics and signal processing and working up to the deep learning models bioacousticians use. The chapters coming next train CNNs on Mel spectrograms of the Hillenbrand vowel recordings, the same kind of input BirdNET uses, and later ones point that work at whale and corvid calls.
+
+- [Fiat Vox](https://peleke.github.io/fiat-vox/): read it online. Source: [Peleke/fiat-vox](https://github.com/Peleke/fiat-vox).
 
 ---
 
